@@ -66,4 +66,4 @@ python main.py --wandb
 
 ## Paper
 [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://arxiv.org/abs/2101.03961)
-"# Sparse-MOE" 
+
