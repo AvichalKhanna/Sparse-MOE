@@ -1,0 +1,10 @@
+An MoE is a mixture of experts model rather than ac tivation all the part sof a model only activates some to prevent computational costs 
+uses a router to route queries to sepcific experts
+
+Google Switch Transformer - 2021 
+Google switch transformer is a type of Micture of Experts MoEneural network architecture designed to scale large language models to over a trillion paramters while keeping the computational costs low 
+
+So essentially in sparse moe only a small subset of the model is activated for each inpuit instead of the entire network being activated every single time.
+
+
+WikiText-103 is a dataset of wikipedia articles, the model tries to  predict the next word and compare it against the dense baseline which is a normal transformer of the same size, and you see if the sparse version is faster while still being accurate.
